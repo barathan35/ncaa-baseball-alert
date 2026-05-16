@@ -1,0 +1,15 @@
+{
+  "name": "ncaa-baseball-alert",
+  "version": "1.0.0",
+  "description": "Discord notifier for NCAA baseball games where a team leads by 10+ runs.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "dotenv": "^16.4.7",
+    "node-cron": "^3.0.3"
+  }
+}
